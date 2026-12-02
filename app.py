@@ -78,7 +78,7 @@ def get_judgment_badge(val):
     elif "최종 부적합" in v_str or "FAIL" in v_str:
         return '<span style="background-color:#fce8e6; color:#c5221f; padding:2px 5px; border-radius:10px; font-size:9.5px; white-space:nowrap; display:inline-block;">🔴 최종부적합(FAIL)</span>'
     elif "조건부 진행" in v_str:
-        return '<span style="background-color:#fef7e0; color:#b06000; padding:2px 5px; border-radius:10px; font-size:9.5px; white-space:nowrap; display:inline-block;">🟣 조건부진행</span>'
+        return '<span style="background-color:#fef7e0; color:#e6e6fa; padding:2px 5px; border-radius:10px; font-size:9.5px; white-space:nowrap; display:inline-block;">🟣 조건부진행</span>'
     elif "대기" in v_str or "확인" in v_str:
         return '<span style="background-color:#fef7e0; color:#b06000; padding:2px 4px; border-radius:8px; font-size:8.5px; white-space:nowrap; display:inline-block;">🟡 판정대기</span>'
     else:
