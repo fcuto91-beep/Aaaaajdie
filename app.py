@@ -342,7 +342,7 @@ try:
         with col_f1:
             q = st.text_input("🔍 검색", placeholder="검색어 입력...")
         with col_f2:
-            filter_options = ["전체 보기", "🟢 최종 적합 (PASS)", "🔴 최종 부적합 (FAIL)", "🟠 조건부 진행 (특이사항 확인)", "🟡 판정 대기"]
+            filter_options = ["전체 보기", "🟢 최종 적합 (PASS)", "🔴 최종 부적합 (FAIL)", "🟣 조건부 진행 (특이사항 확인)", "🟡 판정 대기"]
             selected_single_filter = st.selectbox("🏷️ 최종 판정 (선택)", filter_options)
         
         if q:
