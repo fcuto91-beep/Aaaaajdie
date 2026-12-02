@@ -78,7 +78,7 @@ def get_judgment_badge(val):
     elif "최종 부적합" in v_str or "FAIL" in v_str:
         return '<span style="background-color:#fce8e6; color:#c5221f; padding:2px 5px; border-radius:10px; font-size:9.5px; white-space:nowrap; display:inline-block;">🔴 최종부적합(FAIL)</span>'
     elif "조건부 진행" in v_str:
-        return '<span style="background-color:#fef7e0; color:#b19cd9; padding:2px 5px; border-radius:10px; font-size:9.5px; white-space:nowrap; display:inline-block;">🟣 조건부진행</span>'
+        return '<span style="background-color:#f3e8ff; color:#7e22ce; padding:2px 5px; border-radius:10px; font-size:9.5px; font-weight:600; white-space:nowrap; display:inline-block;">🟣 조건부진행</span>'
     elif "대기" in v_str or "확인" in v_str:
         return '<span style="background-color:#fef7e0; color:#b06000; padding:2px 4px; border-radius:8px; font-size:8.5px; white-space:nowrap; display:inline-block;">🟡 판정대기</span>'
     else:
@@ -654,7 +654,7 @@ except Exception as e:
 st.markdown("---")
 st.markdown(
     "<div style='text-align: right; color: #888; font-size: 12px; line-height: 1.4;'>" \
-    "Author : 메이크업공정혁신팀 김태현 책임기사<br>Version : v1.11.64 (Initial Access Password Gate Added)" \
+    "Author : 메이크업공정혁신팀 김태현 책임기사<br>Version : v1.11.65 (Conditional Badge Purple Style)" \
     "</div>", 
     unsafe_allow_html=True
 )
