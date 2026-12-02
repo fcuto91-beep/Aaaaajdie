@@ -281,7 +281,7 @@ with st.form("f1", clear_on_submit=True):
     nail = st.selectbox("손톱 박리 결과", result_options)
     tape = st.selectbox("테이프 박리 결과", result_options)
     
-    judgment_options = ["🟢 최종 적합 (PASS)", "🔴 최종 부적합 (FAIL)", "🟠 조건부 진행 (특이사항 확인)", "🟡 판정 대기"]
+    judgment_options = ["🟢 최종 적합 (PASS)", "🔴 최종 부적합 (FAIL)", "🟣 조건부 진행 (특이사항 확인)", "🟡 판정 대기"]
     manual_judgment = st.selectbox("최종 판정 (협의 후 변경 가능)", judgment_options)
     
     up_file = st.file_uploader("검사 사진", type=["jpg", "jpeg", "png"])
@@ -567,7 +567,7 @@ try:
                         tape_default = tape_opts.index(curr_tape) if curr_tape in tape_opts else 0
                         edit_tape = st.selectbox("테이프 박리 결과 수정", tape_opts, index=tape_default, key=f"edit_tape_{sel_idx}")
                         
-                        judg_opts = ["🟢 최종 적합 (PASS)", "🔴 최종 부적합 (FAIL)", "🟠 조건부 진행 (특이사항 확인)", "🟡 판정 대기"]
+                        judg_opts = ["🟢 최종 적합 (PASS)", "🔴 최종 부적합 (FAIL)", "🟣 조건부 진행 (특이사항 확인)", "🟡 판정 대기"]
                         curr_judg = str(curr_row.get("최종판정", ""))
                         judg_default = judg_opts.index(curr_judg) if curr_judg in judg_opts else 0
                         edit_judg = st.selectbox("최종 판정 수정", judg_opts, index=judg_default, key=f"edit_judg_{sel_idx}")
